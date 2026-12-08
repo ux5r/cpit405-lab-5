@@ -1,0 +1,86 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#search {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 200px;
+    margin-right: 10px;
+}
+
+#team-filter {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 150px;
+}
+
+.table-filters {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    cursor: pointer;
+}
+
+.dark-mode {
+    background-color: #333;
+    color: #f4f4f4;
+}
+
+.dark-mode table {
+    border-color: #555;
+}
+
+.dark-mode th,
+.dark-mode td {
+    border-color: #555;
+}
+.container { width: min(100% - 32px, 1050px); padding: 20px 0; }
+header, .table-filters { flex-wrap: wrap; gap: 12px; }
+header { margin-bottom: 16px; }
+.table-scroll { overflow-x: auto; }
+table { background: white; }
+th { background: #e3ebf4; }
+th button { background: transparent; border: 0; color: inherit; font: inherit; font-weight: bold; text-align: left; width: 100%; cursor: pointer; }
+th[aria-sort="ascending"] button::after { content: " ↑"; }
+th[aria-sort="descending"] button::after { content: " ↓"; }
+#dark-mode-toggle { padding: .7rem 1rem; border: 1px solid #657383; border-radius: 4px; cursor: pointer; }
+.highlight { background: #e8f3ff; }
+.points { background-image: linear-gradient(to right, #4682ab var(--width), transparent var(--width)); background-repeat: no-repeat; background-position: bottom left; background-size: 100% 3px; }
+.dark-mode { color-scheme: dark; }
+.dark-mode table { background: #25303b; }
+.dark-mode th { background: #344554; }
+.dark-mode .highlight { background: #31495b; }

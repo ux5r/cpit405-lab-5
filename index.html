@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NBA Stats</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>NBA Player Stats</h1>
+            <button id="dark-mode-toggle" aria-pressed="false">Toggle Dark Mode</button>
+        </header>
+
+        <search class="table-filters">
+            <input type="text" id="search" aria-label="Search players by name" placeholder="Search players...">
+            <select id="team-filter" aria-label="Filter by team">
+                <option value="all">All teams</option>
+                <!-- Teams will be populated in JS -->
+            </select>
+        </search>
+
+        <div class="table-scroll"><table id="player-stats">
+            <thead>
+                <tr>
+                    <th scope="col"><button data-key="name">Name</button></th>
+                    <th scope="col"><button data-key="team">Team</button></th>
+                    <th scope="col"><button data-key="points">Points</button></th>
+                    <th scope="col"><button data-key="rebounds">Rebounds</button></th>
+                    <th scope="col"><button data-key="assists">Assists</button></th>
+                </tr>
+            </thead>
+            <tbody id="player-rows">
+                <!-- Rows will be populated in JS -->
+            </tbody>
+        </table></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
